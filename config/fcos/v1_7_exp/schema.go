@@ -15,7 +15,7 @@
 package v1_7_exp
 
 import (
-	base "github.com/coreos/butane/base/v0_7_exp"
+	base "github.com/coreos/butane/base/v0_7"
 )
 
 type Config struct {
